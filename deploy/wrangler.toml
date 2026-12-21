@@ -1,0 +1,7 @@
+name = "camclass"
+main = "worker.js"
+compatibility_date = "2024-09-23"
+
+[[routes]]
+pattern = "camclass.getlitter.cloud"
+custom_domain = true
